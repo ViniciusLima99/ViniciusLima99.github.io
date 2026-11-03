@@ -1,0 +1,241 @@
+:root {
+  --bg: #0b1120;
+  --panel: #020617;
+  --accent: #38bdf8;
+  --text: #e5e7eb;
+  --muted: #94a3b8;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.75;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 1.5rem;
+}
+
+.hero {
+  position: relative;
+  padding: 5rem 0 4rem;
+  background: linear-gradient(145deg, #020617, #020617aa);
+  overflow: hidden;
+}
+
+.hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top, #38bdf830, transparent 60%);
+}
+
+.hero-content {
+  position: relative;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.hero h2 {
+  font-weight: 400;
+  color: var(--accent);
+  margin-top: .3rem;
+}
+
+.tagline {
+  margin-top: 1rem;
+  max-width: 600px;
+  color: var(--muted);
+}
+
+.socials a {
+  display: inline-block;
+  margin-right: 1rem;
+  margin-top: 1.3rem;
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.socials a:hover {
+  border-color: var(--accent);
+}
+
+main {
+  padding: 3.5rem 0;
+}
+
+.card {
+  background: var(--panel);
+  border-radius: 14px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 15px 40px rgba(0,0,0,.25);
+}
+
+h3 {
+  color: var(--accent);
+  margin-bottom: .8rem;
+  font-size: 1.4rem;
+}
+
+.tech-grid span {
+  display: inline-block;
+  background: #020617;
+  padding: .5rem .9rem;
+  margin: .3rem;
+  border-radius: 8px;
+  font-size: .85rem;
+  color: var(--muted);
+}
+
+.timeline .entry {
+  margin-bottom: 1.4rem;
+}
+
+.timeline h4 {
+  font-size: 1.1rem;
+}
+
+.timeline span {
+  font-size: .85rem;
+  color: var(--muted);
+}
+
+.projects li,
+.courses li {
+  margin-left: 1rem;
+  margin-bottom: .5rem;
+}
+
+footer {
+  text-align: center;
+  padding: 1.2rem;
+  color: var(--muted);
+}
+
+.card,
+.tech-grid span,
+.socials a,
+.projects li,
+.courses li {
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 25px 60px rgba(0,0,0,.35);
+}
+
+
+.socials a:hover {
+  color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.tech-grid span:hover {
+  background: #020617;
+  color: var(--accent);
+  transform: scale(1.05);
+}
+
+.projects li:hover,
+.courses li:hover {
+  color: var(--accent);
+  padding-left: 5px;
+}
+
+
+@media (max-width: 768px) {
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero h2 {
+    font-size: 1.2rem;
+  }
+
+  .tagline {
+    font-size: .95rem;
+  }
+
+  .card {
+    padding: 1.5rem;
+  }
+
+  .tech-grid span {
+    font-size: .8rem;
+    padding: .45rem .7rem;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .hero {
+    padding: 3.5rem 0 3rem;
+  }
+
+  .hero h1 {
+    font-size: 1.9rem;
+  }
+
+  .socials a {
+    display: block;
+    margin: .5rem 0;
+  }
+
+  .projects li,
+  .courses li {
+    font-size: .9rem;
+  }
+}
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.entry {
+  min-width: 0;
+}
+
+.entry h4 {
+  margin: 0 0 8px;
+  line-height: 1.4;
+}
+
+.entry span {
+  display: block;
+  margin-bottom: 12px;
+}
+
+.entry p {
+  margin: 0 0 12px;
+  line-height: 1.7;
+}
+
+.entry ul {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.entry li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+  padding-left: 2px;
+}
+
+.entry li:last-child {
+  margin-bottom: 0;
+}
