@@ -91,7 +91,8 @@ h3 {
 
 .tech-grid span {
   display: inline-block;
-  background: #020617;
+  background: #0f172a;
+  border: 1px solid #1e293b;
   padding: .5rem .9rem;
   margin: .3rem;
   border-radius: 8px;
@@ -133,7 +134,7 @@ footer {
 }
 
 .card:hover {
-  transform: translateY(-6px);
+  transform: translateY(-3px);
   box-shadow: 0 25px 60px rgba(0,0,0,.35);
 }
 
@@ -144,7 +145,7 @@ footer {
 }
 
 .tech-grid span:hover {
-  background: #020617;
+  background: #0f172a;
   color: var(--accent);
   transform: scale(1.05);
 }
@@ -238,4 +239,83 @@ footer {
 
 .entry li:last-child {
   margin-bottom: 0;
+}
+.socials a.destaque {
+  color: var(--bg);
+  background: var(--accent);
+  padding: .35rem .9rem;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.socials a.destaque:hover {
+  color: var(--bg);
+  border-color: transparent;
+}
+
+.card p + p {
+  margin-top: .6rem;
+}
+
+.local {
+  color: var(--muted);
+  font-size: .95rem;
+}
+
+.tech-grupo {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: .4rem;
+}
+
+.tech-grupo .rotulo {
+  min-width: 130px;
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+.projetos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.projeto {
+  display: block;
+  padding: 1.2rem 1.4rem;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color .2s ease;
+}
+
+.projeto:hover {
+  border-color: var(--accent);
+}
+
+.projeto em {
+  display: block;
+  color: var(--accent);
+  font-size: .85rem;
+  font-style: normal;
+  margin: .2rem 0 .5rem;
+}
+
+.projeto p {
+  color: var(--muted);
+  font-size: .95rem;
+  line-height: 1.6;
+}
+
+footer a {
+  color: var(--muted);
+}
+
+@media (max-width: 600px) {
+  .tech-grupo {
+    flex-direction: column;
+    gap: .2rem;
+  }
 }
